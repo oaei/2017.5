@@ -17,7 +17,7 @@ span.important { color:red; }
 </div>
 
 <div class="yellowbar">
-OAEI 2017.5 announced
+Some tasks available. <a href="./special_issue.html">Special issue</a> announced
 </div>
 
 <h1>Ontology Alignment Evaluation Initiative</h1>
@@ -27,8 +27,9 @@ OAEI 2017.5 announced
 </p>
 
 <p>As in 2012,  we are running a pre-evaluation campaign to smooth the transition to the new evaluation platform, the <a href="https://project-hobbit.eu/outcomes/hobbit-platform/">HOBBIT platform</a>. 
-We are also planning to have a <b>special issue</b> devoted to the participants and evaluation of the OAEI 2017.5 (more details to follow). As usual, participants will also be invited to present their results during the 
-Ontology Matching workshop 2018. 
+We are also having a <a href="./special_issue.html">special issue</a> devoted to the participants and evaluation of the OAEI 2017.5 in the 
+<a href="https://www.cambridge.org/core/journals/knowledge-engineering-review" target="_blank">Knowledge Engineering Review</a> journal. 
+As usual, participants will also be invited to present their results during the Ontology Matching workshop 2018. 
 </p>
 
 <p>
@@ -45,7 +46,7 @@ we will have two OAEI contact points: <b>Ernesto Jimenez-Ruiz</b> (ernesto [.] j
 <p>The OAEI 2017.5 campaign will once again confront ontology matchers to
   ontology and data sources to be matched. 
   Please carefully follow the new <a href="">instructions</a> for participation.  
-  This year, the following test sets are available (to be completed):
+  The following test sets are available (<b>to be completed</b>):
 
 <dl compact="1">
 
@@ -61,7 +62,7 @@ we will have two OAEI contact points: <b>Ernesto Jimenez-Ruiz</b> (ernesto [.] j
 <dt><a href="">anatomy</a> </dt><dd>The anatomy
   real world case is about matching the Adult Mouse Anatomy (2744 classes) and the NCI Thesaurus (3304 classes) describing the human anatomy.</dd>
 
-<dt><a href="">conference</a> </dt>
+<dt><a href="./conference">conference</a> </dt>
 <dd>
 The goal of the track is to find alignments within a collection of ontologies describing the domain of organising conferences. Additionally, 'complex correspondences' are also very welcome. Alignments will be evaluated automatically against reference alignments also considering its uncertain version presented at ISWC 2014. Summary results along with detail performance results for each ontology pair (test case) and comparison with tools' performance from last years will be provided.</dd>
 
@@ -108,13 +109,13 @@ the Human Disease Ontology (DOID), the Orphanet and Rare Diseases Ontology (ORDO
 This track is a spinoff from the Process Model Matching Contest. It is concerned with the task of matching process models, 
 originally represented in <a href="https://en.wikipedia.org/wiki/Business_Process_Modeling_Language">BPML</a>. These models have been converted to an ontological representation. The resulting matching 
 task is a special case of an interesting instance matching problem. 
-</dd-->
+</dd>
 
 <a name="instance" />
 <dt><a href="">Instance Matching</a> (im) </dt>
 <dd>
 The Instance Matching Track aims at evaluating the performance of matching tools when the goal is to detect the degree of similarity between pairs of instances expressed in the form of OWL Aboxes. The track consists of different independent tasks and participants can submit results related to one, more, or even all the expected tasks.
-</dd>
+</dd-->
 
 <a name="link" />
 <dt><a href="https://project-hobbit.eu/challenges/oaei2017-5/">Link Discovery</a> (link) 
@@ -135,15 +136,22 @@ represented as trajectories (i.e., sequences of longitude, latitude pairs). This
 <p>
 OAEI track organisers are required to migrate the SEALS datasets following the 
 <a href="https://github.com/hobbit-project/platform/wiki/Develop-a-benchmark-component-in-Java">HOBBIT benchmark specification</a>.
-
 </p>
 
-<p>The OAEI 2017 Spatial Benchmark can be used as <a href="https://github.com/hobbit-project/SpatialBenchmark/tree/master/src/main/java/org/hobbit/spatialbenchmark/platformConnection">template</a>.
-Main contact: <b>Nina Saveta</b>: jsaveta [at] gmail [dot] com
+<p>
+The following benchmark definitions can be used as reference:
+
+<ul>
+
+<li>The OAEI 2017.5 <a href="https://gitlab.com/ernesto.jimenez.ruiz/largebio">Largebio Benchmark</a>.
+Main contact: <b>Ernesto Jimenez Ruiz</b>: ernesto [dot] jimenez [dot] ruiz [at] gmail [dot] com</li>
+
+<li>The OAEI 2017 <a href="https://github.com/hobbit-project/SpatialBenchmark/tree/master/src/main/java/org/hobbit/spatialbenchmark/platformConnection">Spatial Benchmark</a>.
+Main contact: <b>Nina Saveta</b>: jsaveta [at] gmail [dot] com</li>
+
+</ul>
+
 </p>
-
- 
-
 
 
 
@@ -156,19 +164,31 @@ developers are required to follow different instructions with respect to the SEA
 </p>
 
 
-<p>Systems willing to participate in the OAEI 2017.5 need to follow the instructions listed 
-<a href="https://project-hobbit.eu/challenges/oaei2017-5/oaei2017-5-tasks/">here</a>. Main contact: <b>Nina Saveta</b>: jsaveta [at] gmail [dot] com 
+<p>Systems willing to participate in the OAEI 2017.5 need to follow the following instructions:
+
+<ul>
+
+<li><b>Ontology matching tasks</b>. See example of <a href="https://gitlab.com/ernesto.jimenez.ruiz/logmap-hobbit">LogMap wrapping for HOBBIT</a>. So far implements the interfaces for Conference, Anatomy and LArgebio tracks.
+Main contact: <b>Ernesto Jimenez Ruiz</b>: ernesto [dot] jimenez [dot] ruiz [at] gmail [dot] com</li>	
+
+<li>
+<b>Link discovery task</b>. See instructions 
+<a href="https://project-hobbit.eu/challenges/oaei2017-5/oaei2017-5-tasks/">here</a>. Main contact: <b>Nina Saveta</b>: jsaveta [at] gmail [dot] com
+</li> 
 </p>
 
-<p>Alternatively, <b>Sven Hertling</b> (sven [at] informatik [dot] uni-mannheim [dot] de) has created a <i>shortcut</i> to migrate tools from SEALS to HOBBIT. Check details 
- <a href="https://github.com/sven-h/ontMatchingHobbit">here</a> and/or get in touch with Sven. 
+</ul>
+
+
+<p>Alternatively, <b>Sven Hertling</b> (sven [at] informatik [dot] uni-mannheim [dot] de) also provide support to migrate tools from SEALS to HOBBIT. Check details 
+ <a href="https://github.com/sven-h/ontMatchingHobbit">here</a> and/or get in touch with him. 
 </p>
 
 
 
 <p>
 Please check the <a href="http://oaei.ontologymatching.org/doc/oaei-rules.2.html">OAEI rules here</a> before participating. In addition, 
-Systems that rely or are derived from other ontology matching systems should: (a) clearly state the system they rely on, and (b) what was changed from / added to the original system.
+systems that rely or are derived from other ontology matching systems should: (a) clearly state the system they rely on, and (b) what was changed from / added to the original system.
 </p>
 
 
@@ -182,7 +202,7 @@ Systems that rely or are derived from other ontology matching systems should: (a
 
 
 <p>
-Participants will be evaluated with respect to
+We aim at evaluating participants will respect to
 <b>all of the OAEI tracks</b> even though the system 
 might be specialized for some specific kind of matching problems.
 We know that this can be a problem for some systems that have specifically been developed for, e.g., matching biomedical ontologies; 
@@ -195,7 +215,7 @@ but this point can still be emphasized in the specific results paper about the s
 
  <p>
   The results will be reported at
-  the Ontology matching workshop, which will most probably be collocated with the <a href="http://iswc2018.semanticweb.org/">16th
+  the Ontology matching workshop, which will be collocated with the <a href="http://iswc2018.semanticweb.org/">17th
   International Semantic Web Conference</a> (ISWC 2018).
 </p>
 
@@ -245,15 +265,15 @@ The evaluation process is detailed <a href="seals-eval.html">here</a>, and in ge
 <dl compact="1">
 
 
-<dt><b>December</b></dt><dd> Preliminary datasets are available.</dd>
+<dt><b>January</b></dt><dd> Preliminary datasets are available.</dd>
 
-<dt><b>January 31</b></dt><dd> Final datasets available in HOBBIT.</dd>
+<dt><b>March 1 (extended)</b></dt><dd> System registration using this <a href="https://goo.gl/Mbc1XC">form</a>.</dd>
 
-<dt><b>February 1</b></dt><dd> System registration using this <a href="https://goo.gl/Mbc1XC">form</a>.</dd>
+<dt><b>March 9 (extended)</b></dt><dd> Final datasets available in HOBBIT.</dd>
 
-<dt><b>March 1</b></dt><dd> Deadline for tool submission using HOBBIT instructions.</dd>
+<dt><b>March 30 (extended)</b></dt><dd> Deadline for tool submission using HOBBIT instructions.</dd>
 
-<dt><b>March 30</b></dt><dd> Evaluation completed.</dd>
+<dt><b>April 27 (extended)</b></dt><dd> Evaluation completed.</dd>
 
 </dl>
 </p>

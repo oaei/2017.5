@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+<title>OAEI 2017::Instance Matching Track</title>
+<link rel="stylesheet" type="text/css" href="css/style.css">
+<link rel="stylesheet" type="text/css" href="css/slimbox2.css" media="screen" />
+<link rel="stylesheet" type="text/css" href="css/popup.css" media="all" />
+
+<link rel="stylesheet" href="http://fonts.googleapis.com/css?family=UnifrakturMaguntia">
+<link rel="stylesheet" href="css/jqmath-0.4.0.css">
+<script src="js/jquery-1.4.3.min.js"></script>
+<script src="js/jqmath-etc-0.4.0.min.js"></script>
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/slimbox2.js"></script>
+<script type="text/javascript" src="js/popup.js"></script>
+<script type="text/javascript" src="js/hidecode.js"></script>
+</head><body>
+
+<div class="header">
+<a style="color: grey; line-height: 5mm;" target="_blank" href="http://oaei.ontologymatching.org/2017/">Ontology
+ Alignment Evaluation Initiative - The OAEI 2017.5 Campaign</a>
+<a href="http://oaei.ontologymatching.org/2017" target="_blank">
+<img src="imgs/oaeismall.jpg" style="float: right; margin-left: 10pt; margin-right: 10pt; margin-bottom: 10pt; border-style: none; width: 175px;" alt="" /></a>
+<a href="http://www.seals-project.eu/" target="_blank">
+<!-- <img src="imgs/Seals-logo-5.png" style="clear: right; float: right; margin-right: 20pt; margin-left: 10pt; margin-bottom: 10pt; border-style: none; width: 150px;" alt="" /></a> -->
+</div>
+
+
+<h1>OAEI 2017::Instance Matching Track</h1>
+
+
+<p>The Instance Matching Track aims at evaluating the performance of matching tools when the goal is to detect the degree of similarity between pairs of items/instances expressed in the form of OWL Aboxes. </p>
+
+<p>The track is organized in the following <strong>independent tasks</strong>, namely:
+<ul>
+<!-- <li><a href="#sabine">SABINE Task</a></li> -->
+<li><a href="#forth">SYNTHETIC Task</a></li>
+</ul>
+
+<p>
+To participate to the Instance Matching Track, <strong>submit results related to one, more, or even all the expected tasks</strong>.
+</p>
+
+
+<h1>Task description</h1>
+
+<section id="forth">
+<h2><a name="forth">SYNTHETIC Task</a>  <!-- (<a onclick="toggleMe('synth_description'); return false;" href="#">show/hide results</a>)  -->
+</h2>
+
+<!-- <div id="synth_description" class="results" style="display:none;"> 
+    <h2>Results of the SYNTHETIC Task</h2>
+    <h3>Participants</h3>  
+    <div class="res_content">
+    <ul>
+    <li>AML</li>
+    <li>I-Match</li>
+    <li>Legato</li>
+    <li>LogMap</li>
+    </ul>
+    </div>
+    
+    <h3>Analysis by precision, recall, and F-measure</h3>
+<div class="cell-container">
+	<div class="header-table">
+	<div class="table-row">
+	<div class="cell-container">
+	<div class="table-data-left">
+		<table cellpadding="5" cellspacing="2">
+		    <tr>
+			<td colspan="6" class="bold">SPIMBENCH Sandbox </td>   
+		    </tr>
+		    <tr>
+			    <td class="bold"></td>
+			    <td class="bold">Precision</td>
+			    <td class="bold">Recall</td>
+			    <td class="bold">F-measure</td>
+		    </tr>
+		    <tr>
+			    <td class="bold">AML</td>
+			    <td class="text">0.849</td>
+			    <td class="text">1.000</td>
+			    <td class="text">0.918</td>
+		    </tr>
+		    <tr>
+			    <td class="bold">I-Match</td>
+			    <td class="text">0.854</td>
+			    <td class="text">0.997</td>
+			    <td class="text">0.920</td>
+		    </tr>
+		    <tr>
+			    <td class="bold">Legato</td>
+			    <td class="text">0.980</td>
+			    <td class="text">0.730</td>
+			    <td class="text">0.840</td>
+		    </tr>
+		    <tr>
+			    <td class="bold">LogMap</td>
+			    <td class="text">0.938</td>
+			    <td class="text">0.763</td>
+			    <td class="text">0.841</td>
+		    </tr>
+		</table>
+	</div>
+	<div class="table-data-right">
+		<table cellpadding="5" cellspacing="2">
+		<tr>
+			<td colspan="6" class="bold">SPIMBENCH Mainbox </td>   
+		</tr>
+		<tr>
+			<td class="bold"></td>
+			<td class="bold">Precision</td>
+			<td class="bold">Recall</td>
+			<td class="bold">F-measure</td>
+		</tr>
+		<tr>
+			<td class="bold">AML</td>
+			<td class="text">0.855</td>
+			<td class="text">1.000</td>
+			<td class="text">0.922</td>
+		</tr>
+		<tr>
+			<td class="bold">I-Match</td>
+			<td class="text">0.856</td>
+			<td class="text">0.997</td>
+			<td class="text">0.921</td>
+		</tr>
+		<tr>
+			    <td class="bold">Legato</td>
+			    <td class="text">0.970</td>
+			    <td class="text">0.700</td>
+			    <td class="text">0.810</td>
+		    </tr>
+		<tr>
+			<td class="bold">LogMap</td>
+			<td class="text">0.893</td>
+			<td class="text">0.709</td>
+			<td class="text">0.790</td>
+		</tr>
+		</table>
+	</div>
+	</div></div></div>
+</div>
+</div> <!--toshowEnd--> 
+
+	<p>
+	The goal of the SYNTHETIC task is to determine when two OWL instances describe the same Creative Work. A dataset is composed of a Tbox and corresponding Abox. Source and target datasets share almost the same Tbox (with some difference in the properties' level, due to the structure-based transformations). Ontology instances are described through 22 classes, 31 DatatypeProperty, and 85 ObjectProperty properties. From those properties, we have 1 InverseFunctionalProperty and 2 FunctionalProperties. What we expect from participants. Participants are requested to match instances in the source dataset (Abox1.ttl) against the instances of the target dataset (Abox2.ttl). The task goal is to produce a set of mappings between the pairs of matching instances that are found to refer to the same real-world entity. An instance in the source dataset can have none or one matching counterparts in the target dataset. We ask the participants to map only instances of Creative Works (NewsItem, BlogPost and Programme) and not the instances of the other classes.
+	</p>
+    <p>
+	The SYNTHETIC task is composed of two datasets with different scales (i.e., number of instances to match):
+	<ul>
+		<li><strong>Sandbox</strong> (~380 INSTANCES, ~10000 TRIPLES). It contains two datasets called <i>source</i> and <i>target</i> as well as the set of expected mappings (i.e., reference alignment).</li>
+		<li><strong>Mainbox</strong> (~1800 CWs, ~50000 TRIPLES). It contains two datasets called <i>source</i> and <i>target</i>. This test is <i>blind</i>, meaning that the reference alignment is not given to the participants.</li>
+	</ul>
+	In both datasets, the goal is to discover the matching pairs (i.e., mappings) among the instances in the source dataset and the instances in the target dataset. 
+	</p>
+	<p>
+    The SYNTHETIC datasets are generated and transformed using SPIMBENCH by altering a set of original data through value-based, structure-based, and semantics-aware transformations (simple combination of transformations).
+    </p>
+
+	<p><strong>Download datasets:
+    	<a href="http://users.ics.forth.gr/~jsaveta/.index.php?dir=OAEI_IM_SPIMBENCH_2017_5">Datasets</a>
+    	</strong>
+    </p>
+    <p>
+    	<strong>Contact:</strong> Tzanina Saveta (<a href="mailto:jsaveta@ics.forth.gr">jsaveta@ics.forth.gr</a>) and Irini Fundulaki (<a href="mailto:fundul@ics.forth.gr">fundul@ics.forth.gr</a>).
+    </p>
+
+
+</section>
+
+
+
+</section>
+
+<br />
+<br />
+<div class="address">
+<div class="footer">
+<a href="http://islab.di.unimi.it/im_oaei_2017">the Instance Matching Track @ OAEI 2017</a></div>
+</div>
+</body></html>

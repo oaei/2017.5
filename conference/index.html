@@ -27,20 +27,25 @@ Zamazal, O., Svátek, V. (2017). The Ten-Year OntoFarm and its Fertilization wit
 Further evaluation methods and details are in progress and will be ready soon.
 <p>Results will be available according to the <a href="#schedule">schedule</a>.</p>-->
 
-<h2>Data set</h2>
+<h2>Data set and HOBBIT Supporting Evaluation</h2>
 <a name="datasets">
 <p>Data set is available from this web-page (see below). You can either download them and try them on your own or you can directly use the HOBBIT platform. Both options are possible, however finally systems willing to participate in the OAEI 2017.5 need to follow the instructions as described on the <a href="../index.html">main page</a>.
+Systems participating in this track should explicitly mention that implements its API: <b>bench:ConferenceAPI</b>. See the implementation of the <a href="https://gitlab.com/ernesto.jimenez.ruiz/logmap-hobbit">LogMap system</a> and its <a href="https://git.project-hobbit.eu/ernestoj/logmapsystem">metadata description</a> (system.ttl).</p>
 
-<p>Systems participating in this track must define that "hobbit:implementsAPI bench:ConferenceAPI;"</p>
+<div class="testsuite">
+<ul>
+<li><b>Benchmark API:</b> <span class="testsuiteid">bench:ConferenceAPI</span></li>
+</ul>
+</div>
 
 <p>
-For running the conference track using the HOBBIT platform you can use the <a href="http://master.project-hobbit.eu/benchmarks" target="_blank">web interface</a> and selecting:
+For running the conference track using the HOBBIT platform (see <a href="https://github.com/hobbit-project/platform/wiki/Experiments">more information</a>) you can use the <a href="http://master.project-hobbit.eu/benchmarks" target="_blank">web interface</a> and selecting:
 <ul>
-	<li><b>OAEI Conference benchmark</b> (<a href="https://git.project-hobbit.eu/ondrej.zamazal/conference/blob/master/benchmark.ttl" target="_blank">the metadata file of the benchmark</a>) - where you can run one selected test case (ready to use)</li>
-	<li><b>OAEI Conference benchmark ALL</b> (<a href="https://git.project-hobbit.eu/ondrej.zamazal/conference1/blob/master/benchmark.ttl" target="_blank">the metadata file of the benchmark</a>) - where you can run all test cases at once (in progress)</li>
+	<li><b>OAEI Conference benchmark</b> (<a href="https://git.project-hobbit.eu/ondrej.zamazal/conference/blob/master/benchmark.ttl" target="_blank">the metadata file of the benchmark</a>) - where you can run one selected test case (<b>ready to use</b>)</li>
+	<!--<li><b>OAEI Conference benchmark ALL</b> (<a href="https://git.project-hobbit.eu/ondrej.zamazal/conference1/blob/master/benchmark.ttl" target="_blank">the metadata file of the benchmark</a>) - where you can run all test cases at once (<b>not ready yet - in progress</b>)</li>-->
 </ul>
 </p>
-
+<h3>Dataset description</h3>
 <p><a href="data/conference.zip">The collection of ontologies</a> is dealing with <b>conference organization</b>. They have been developed within <a href="http://owl.vse.cz:8080/ontofarm/">OntoFarm project</a>. 16 ontologies are included; the last one (linklings.owl) is in the OWL 2 profile. 
 Each of them is shortly described in the following table. Ontologies have been based upon three types of underlying resources:
 <ul>
